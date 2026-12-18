@@ -520,3 +520,5 @@ const UsersAvatarPathPrefix = "-/avatars"
 // GeneratedAvatarsPathPrefix is the path prefix to avatars generated from a
 // seed, for people who have no user, e.g., commit authors.
 const GeneratedAvatarsPathPrefix = UsersAvatarPathPrefix + "/seed"
+
+// CI baseline marker (comment only): compares this fork's CI with the fix PR.
